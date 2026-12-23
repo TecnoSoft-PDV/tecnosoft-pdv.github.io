@@ -171,6 +171,16 @@ h1 em{font-style:normal;color:var(--accent)}
 .dos-pasos{grid-template-columns:repeat(2,1fr)}
 @media(max-width:760px){.dos-pasos{grid-template-columns:1fr}}
 
+/* Los dos usos de la portada: el celular y el Punto de Venta */
+.usos{margin-top:104px;text-align:left}
+.usos h2{margin-top:16px}
+.usos .dos .lead{margin:20px 0 0}
+.uso-pdv{margin-top:112px;text-align:center}
+.uso-pdv .lead{margin:20px auto 0}
+.uso-pdv .shot{margin-top:56px}
+.marcas .pronto-tambien{margin:0 0 0 4px}
+@media(max-width:900px){.usos{margin-top:80px}.uso-pdv{margin-top:80px}}
+
 /* Próximamente */
 .pronto{background:var(--bg-2);border-block:1px solid var(--line)}
 .pronto .tile{background:#fff}
@@ -249,10 +259,67 @@ footer a{color:var(--muted);text-underline-offset:3px}
       <a class="btn ghost" href="#como-funciona">Ver cómo funciona</a>
     </div>
 
+    <div class="usos">
+      <div class="dos">
+        <div class="tel rv" aria-hidden="true">
+          <div class="phone">
+            <div class="screen">
+              <div class="screen-top"><span>21:40</span><b></b><span>5G</span></div>
+              <div class="chat">
+                <div class="chat-top">
+                  <span class="av"><img src="iconos/claude.png" alt=""></span>
+                  <div><b>Claude</b><small><i></i> Conectado al Punto de Venta</small></div>
+                </div>
+                <div class="chat-body">
+                  <div class="msg yo"><p>¿Qué producto se vendió más este mes?</p></div>
+                  <div class="msg ia ancho"><span class="av"><img src="iconos/claude.png" alt=""></span><div>
+                    <p>La Remera R100 negra: 86 unidades, por $&nbsp;1.290.000.</p>
+                    <table class="mini">
+                      <tr><th>Producto</th><th>Unidades</th></tr>
+                      <tr><td>Remera R100 negra</td><td>86</td></tr>
+                      <tr><td>Jean J20 azul</td><td>41</td></tr>
+                      <tr><td>Buzo B07 gris</td><td>33</td></tr>
+                    </table>
+                  </div></div>
+                  <div class="msg yo"><p>¿Y cuánto vendió hoy cada sucursal?</p></div>
+                  <div class="msg ia ancho"><span class="av"><img src="iconos/claude.png" alt=""></span><div>
+                    <table class="mini">
+                      <tr><th>Sucursal</th><th>Importe</th></tr>
+                      <tr><td>Centro</td><td>$&nbsp;1.020.400</td></tr>
+                      <tr><td>Norte</td><td>$&nbsp;824.900</td></tr>
+                    </table>
+                  </div></div>
+                </div>
+                <div class="chat-in"><span>Escribile a Claude…</span><i><svg><use href="#enviar"/></svg></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="rv">
+          <span class="eyebrow">Desde el celular</span>
+          <h2>Tu negocio, estés donde estés.</h2>
+          <p class="lead">Conectás tu cuenta de Claude con el Punto de Venta una sola vez y le preguntás desde la aplicación, en el celular o en la computadora: en el local, en tu casa o de viaje.</p>
+          <ul class="lst">
+            <li>Sin el Punto de Venta abierto y sin instalar nada en cada computadora.</li>
+            <li>Con tu suscripción de Claude de siempre.</li>
+            <li>Cada usuario con la suya, viendo lo mismo que en el Punto de Venta.</li>
+          </ul>
+          <div class="marcas"><small>Funciona con</small><span><img src="iconos/claude.png" alt=""> Claude</span><small class="pronto-tambien">ChatGPT, próximamente</small></div>
+        </div>
+      </div>
+
+      <div class="uso-pdv">
+        <div class="rv">
+          <span class="eyebrow">En el Punto de Venta</span>
+          <h2>Y en el local, desde tus pantallas.</h2>
+          <p class="lead">En la computadora del local lo abrís desde cualquier consulta, con la cuenta de IA de tu comercio, y le preguntás por lo que tenés en pantalla.</p>
+        </div>
     <figure class="shot" style="margin-bottom:0">
       <img src="imagenes/asistente-de-ia/consulta-de-ventas.png" width="1440" height="920" alt="La consulta de ventas del Punto de Venta con el Asistente de IA recién abierto desde el botón flotante del robot, abajo a la derecha: arriba dice qué consulta tiene en pantalla y propone ejemplos de preguntas.">
       <figcaption class="leyenda">Capturas del Punto de Venta, con datos de ejemplo.</figcaption>
     </figure>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -422,56 +489,7 @@ footer a{color:var(--muted);text-underline-offset:3px}
       <p class="lead">Estamos trabajando en esto. Todavía no está en el Punto de Venta.</p>
     </div>
 
-    <div class="dos">
-      <div class="tel rv" aria-hidden="true">
-        <div class="phone">
-          <div class="screen">
-            <div class="screen-top"><span>20:14</span><b></b><span>5G</span></div>
-            <div class="chat">
-              <div class="chat-top">
-                <span class="av"><img src="iconos/claude.png" alt=""></span>
-                <div><b>Claude</b><small><i></i> Conectado al Punto de Venta</small></div>
-              </div>
-              <div class="chat-body">
-                <div class="msg yo"><p>¿Qué producto se vendió más este mes?</p></div>
-                <div class="msg ia ancho"><span class="av"><img src="iconos/claude.png" alt=""></span><div>
-                  <p>La Remera R100 negra: 86 unidades, por $&nbsp;1.290.000.</p>
-                  <table class="mini">
-                    <tr><th>Producto</th><th>Unidades</th></tr>
-                    <tr><td>Remera R100 negra</td><td>86</td></tr>
-                    <tr><td>Jean J20 azul</td><td>41</td></tr>
-                    <tr><td>Buzo B07 gris</td><td>33</td></tr>
-                  </table>
-                </div></div>
-                <div class="msg yo"><p>¿Qué se vende mucho y tiene poco stock?</p></div>
-                <div class="msg ia ancho"><span class="av"><img src="iconos/claude.png" alt=""></span><div>
-                  <table class="mini">
-                    <tr><th>Producto</th><th>Quedan</th></tr>
-                    <tr><td>R100 negra M</td><td>2</td></tr>
-                    <tr><td>Jean J20 azul 38</td><td>1</td></tr>
-                    <tr><td>Buzo B07 gris L</td><td>3</td></tr>
-                  </table>
-                </div></div>
-              </div>
-              <div class="chat-in"><span>Escribile a Claude…</span><i><svg><use href="#enviar"/></svg></i></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="rv">
-        <span class="eyebrow">En Claude o ChatGPT</span>
-        <h2 style="margin-top:16px">Tu negocio, también desde tu casa.</h2>
-        <p class="lead">Vas a conectar tu cuenta de Claude o de ChatGPT con el Punto de Venta una sola vez y preguntarle desde la aplicación, en la computadora o en el celular.</p>
-        <div class="marcas"><small>Va a funcionar con</small><span><img src="iconos/claude.png" alt=""> Claude</span><span><img src="iconos/chatgpt.png" alt=""> ChatGPT</span></div>
-        <ul class="lst">
-          <li>Sin instalar nada en cada computadora.</li>
-          <li>Con tu suscripción de siempre.</li>
-          <li>Cada usuario con la suya, viendo lo mismo que en el Punto de Venta.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="bento" style="margin-top:112px">
+    <div class="bento">
       <article class="tile w6 rv">
         <div class="combina">
           <div>
@@ -528,7 +546,7 @@ footer a{color:var(--muted);text-underline-offset:3px}
       <details><summary>¿Qué datos salen de mi comercio?</summary><p>Las preguntas y los resultados de las consultas viajan al proveedor de IA que elijas, para que pueda responder. Van con las columnas de tus grillas, así que también pueden ir el CUIT, el teléfono, el correo electrónico o el domicilio de un cliente, cuando la consulta los trae.</p></details>
       <details><summary>¿Necesito internet?</summary><p>Sí. La inteligencia artificial funciona en los servidores del proveedor que elijas.</p></details>
       <details><summary>¿Cuánto cuesta?</summary><p>El uso de la IA lo pagás directo al proveedor, por consumo, con la cuenta de IA del comercio. Para sumar el asistente a tu Punto de Venta, <a href="index.html#contacto">consultanos</a>.</p></details>
-      <details><summary>¿Cuándo va a estar disponible?</summary><p>Muy pronto en el Punto de Venta. La conexión con Claude y ChatGPT, después. <a href="index.html#contacto">Consultanos</a> y te contamos.</p></details>
+      <details><summary>¿Cuándo va a estar disponible?</summary><p>Muy pronto en el Punto de Venta y en Claude, en el celular o en la computadora. La conexión con ChatGPT, después. <a href="index.html#contacto">Consultanos</a> y te contamos.</p></details>
     </div>
   </div>
 </section>
